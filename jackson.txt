@@ -146,7 +146,7 @@ gui.Parent         = lplr.PlayerGui
 --  VITALITY UI LIBRARY (replaces AstraUiLib)
 --  Menu bind defaults to Right Shift.
 -- ═══════════════════════════════════════════════════════
-local Library = loadstring(game:HttpGet("https://raw.githubusercontent.com/NoirHUBcc/V1/refs/heads/main/vitality_lua.txt"))()
+local Library = loadstring(game:HttpGet("https://raw.githubusercontent.com/NoirHUBcc/Vatil/refs/heads/main/vitality_lua.txt"))()
 
 local Window = Library:Window({ Name = "Nicotine" })
 print("nicotine: after window")
